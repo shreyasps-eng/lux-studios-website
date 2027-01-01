@@ -46,10 +46,7 @@ figcaption { display: flex; align-items: center; flex-wrap: wrap; justify-conten
 figcaption strong { font-size: 13px; letter-spacing: .075em; font-weight: 670; }
 .play-link { display: inline-flex; gap: 6px; align-items: center; min-height: 44px; padding-inline: 14px; border: 1px solid var(--accent); border-radius: 6px; color: var(--accent); font-size: 13px; font-weight: 600; }
 .play-link:hover { background: var(--accent); color: white; }
-.team { border-block: 1px solid var(--line); padding-block: 37px 42px; display: grid; grid-template-columns: 1fr 2fr; gap: 30px; scroll-margin-top: 16px; }
-.about { border-bottom: 1px solid var(--line); padding-block: 37px 42px; display: grid; grid-template-columns: 1fr 2fr; gap: 30px; margin-bottom: 46px; scroll-margin-top: 16px; }
-.about p { margin: 0; max-width: 620px; color: var(--secondary); font-size: clamp(16px, 1.3vw, 18px); line-height: 1.6; letter-spacing: -.023em; }
-.about strong { font-weight: 620; color: var(--ink); white-space: nowrap; }
+.team { border-block: 1px solid var(--line); padding-block: 37px 42px; display: grid; grid-template-columns: 1fr 2fr; gap: 30px; margin-bottom: 46px; scroll-margin-top: 16px; }
 h2 { margin: 0; font-size: 27px; line-height: 1.2; font-weight: 610; letter-spacing: -.055em; }
 dl { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 0; }
 dl div { padding-left: 24px; border-left: 1px solid var(--line); }
@@ -63,8 +60,7 @@ dd { margin: 0; font-weight: 560; font-size: clamp(20px, 2vw, 28px); letter-spac
   h1 { font-size: clamp(65px, 13vw, 84px); }
   .description { margin: 19px 0 11px; }
   .artwork { aspect-ratio: 1.83; }
-  .team { grid-template-columns: 1fr; gap: 24px; padding-block: 28px 32px; }
-  .about { grid-template-columns: 1fr; gap: 16px; padding-block: 28px 32px; margin-bottom: 26px; }
+  .team { grid-template-columns: 1fr; gap: 24px; padding-block: 28px 32px; margin-bottom: 26px; }
   dl div:first-child { border-left: 0; padding-left: 0; }
 }
 @media (max-width: 420px) {
