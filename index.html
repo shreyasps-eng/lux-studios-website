@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f9f5">
+  <meta name="theme-color" content="#050d1b">
   <title>Flux Studios – Shreyas P, Founder and Developer &amp; Irshad, Co-founder and Co-developer</title>
   <meta name="description" content="Flux Studios is the independent studio behind FLUX INDIA. Shreyas P is the founder and developer of Flux Studios, and Irshad is a co-founder and co-developer.">
   <meta property="og:title" content="Flux Studios – Shreyas P &amp; Irshad">
@@ -11,7 +11,13 @@
   <meta property="og:url" content="https://flux-studios.upperporpoise8.chatgpt.site/">
   <meta property="og:image" content="https://flux-studios.upperporpoise8.chatgpt.site/assets/flux-logo.png">
   <link rel="icon" type="image/svg+xml" href="assets/app-icon.svg">
+  <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    { "imports": { "three": "./assets/vendor/three.module.min.js" } }
+  </script>
+  <script type="module" src="assets/scene.js"></script>
+  <script src="assets/tilt.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#studio">Skip to studio</a>
@@ -22,6 +28,7 @@
         <span>Flux Studios</span>
       </a>
       <nav aria-label="Main navigation">
+        <a href="#flux-india">FLUX INDIA</a>
         <a href="#team">Team</a>
         <a class="nav-contact" href="mailto:fluxstudios45@gmail.com">Contact <span aria-hidden="true">↗</span></a>
       </nav>
@@ -37,19 +44,26 @@
             <span>fluxstudios45@gmail.com</span>
           </a>
         </div>
-        <figure>
-          <div class="artwork"><img src="assets/flux-logo.png" alt="FLUX app logo with a turquoise ribbon forming the letter F" width="1408" height="768" fetchpriority="high"></div>
-          <figcaption>
-            <strong>FLUX INDIA</strong>
-            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.flux.biz">Get it on Google Play <span aria-hidden="true">↗</span></a>
-          </figcaption>
+        <div class="stage" data-stage role="img" aria-label="A three-dimensional turquoise letter F, the Flux Studios mark, slowly turning">
+          <img class="stage-fallback" src="assets/flux-logo.png" alt="" width="1408" height="768" fetchpriority="high">
+        </div>
+      </section>
+      <section id="flux-india" class="game" aria-labelledby="game-title">
+        <div class="game-copy">
+          <p class="eyebrow"><span class="rule" aria-hidden="true"></span> Our game</p>
+          <h2 id="game-title">FLUX INDIA</h2>
+          <p class="description">A business and life simulator set in India.</p>
+          <a class="play-link" href="https://play.google.com/store/apps/details?id=com.flux.biz">Get it on Google Play <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="tilt" data-tilt>
+          <div class="artwork"><img src="assets/flux-logo.png" alt="FLUX app logo with a turquoise ribbon forming the letter F" width="1408" height="768" loading="lazy"></div>
         </figure>
       </section>
       <section class="team" id="team" aria-labelledby="team-title">
         <h2 id="team-title">Studio team</h2>
         <dl>
-          <div><dt>Founder and Developer</dt><dd>Shreyas P</dd></div>
-          <div><dt>Co-founder and Co-developer</dt><dd>Irshad</dd></div>
+          <div class="tilt" data-tilt><dt>Founder and Developer</dt><dd>Shreyas P</dd></div>
+          <div class="tilt" data-tilt><dt>Co-founder and Co-developer</dt><dd>Irshad</dd></div>
         </dl>
       </section>
     </main>
